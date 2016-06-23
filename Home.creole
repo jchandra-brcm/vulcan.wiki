@@ -2,19 +2,19 @@
 
 ==vulcan-4.6-stable/tip
 
-|=Order |=Branch Name |=Patches/Files/Changes|=From |=Description |=Link|
-| 0| backports-4.7/pre-requisite| 8/21/+591,-375|bakcported from 4.7 kernel|Prerequisite patches|[[|link]]|
-| 1| backports-4.8-next/acpi-pci-arm64| 11/17/+392,-101|bakcported from pci -next for 4.8|Prerequisite patches|[[http://git.kernel.org/cgit/linux/kernel/git/helgaas/pci.git|link]]|
-| 2| proposed/acpi-gicv3-its-v6| 7/10/+653,-85|Patch posted on linux-arm|ACPI based GICv3 ITS|[[https://github.com/semihalf-nowicki-tomasz/linux/tree/its-acpi-v6|link]]|
-| 3| proposed/vulcan-dma-alias-fix-v2| 2/3/+20,-0|Patch posted to linux-pci|DMA alias search fix for Vulcan|[[http://www.spinics.net/lists/linux-pci/msg51001.html|link]]|
-| 4| backports-4.7/vulcan-pmu| 7/4/+368,-187|Backport from 4.7 kernel|Vulcan specific perf events|[[|link]]|
-| 5| backports-4.7/arm64-numa| 6/21/+1071,-35|Backport from 4.7|NUMA support for ARM64|[[|link]]|
-| 6| backports-4.8-next/arm64-acpi-numa| 16/19/+388,-203|Backported from linux-pm.git -next for 4.8|ACPI based NUMA|[[http://git.kernel.org/cgit/linux/kernel/git/rafael/linux-pm.git|link]]|
-| 7| proposed/vulcan-lowspeed-io| 6/4/+72,-16|Posted on various mailing lists|Low speed IO drivers|[[http://git.kernel.org/cgit/linux/kernel/git/linusw/linux-gpio.git https://patchwork.ozlabs.org/project/linux-i2c/list|link]]|
-| 8| backports-4.7/acpi-kvm-arm64| 10/12/+381,-168|Backported from 4.7|ACPI based KVM setup|[[|link]]|
-| 9| proposed/acpi-spcr-v8| 4/11/+215,-14|Posted on linux-kernel|Console setup in ACPI boot|[[https://lkml.org/lkml/2016/5/20/305|link]]|
-|10| proposed/acpi-perf-arm64-v3| 5/8/+360,-83|Posted to linux-kernel|ACPI based PMU setup for ARM64|[[https://lkml.org/lkml/2016/4/8/548|link]]|
-|11| backports-4.7/aarch32-el0-unsupported| 6/6/+173,-117|Backported from 4.7|Handle processor without 32-bit support in EL0|[[|link]]|
+|=# |=Branch |=n|=Stat|=From |=Desc |=Link|
+| 1| backports-4.7/pre-requisite|8|21/+591,-375| 4.7| Prerequisite patches||
+| 2| backports-4.8-next/acpi-pci-arm64|11|17/+392,-101| 4.8 pci -next| ACPI based PCI for ARM64|[[pci git | http://git.kernel.org/cgit/linux/kernel/git/helgaas/pci.git]] |
+| 3| proposed/acpi-gicv3-its-v6|7|10/+653,-85| linux-arm list| ACPI based GICv3 ITS|[[github | https://github.com/semihalf-nowicki-tomasz/linux/tree/its-acpi-v6]] |
+| 4| proposed/vulcan-dma-alias-fix-v2|2|3/+20,-0| linux-pci list| DMA alias search fix for Vulcan|[[mail | http://www.spinics.net/lists/linux-pci/msg51001.html]] |
+| 5| backports-4.7/vulcan-pmu|7|4/+368,-187| 4.7| Vulcan specific perf events||
+| 6| backports-4.7/arm64-numa|6|21/+1071,-35| 4.7| NUMA support for ARM64||
+| 7| backports-4.8-next/arm64-acpi-numa|16|19/+388,-203| 4.8 linux-pm.git -next| ACPI based NUMA|[[linux-pm git | http://git.kernel.org/cgit/linux/kernel/git/rafael/linux-pm.git]] |
+| 8| proposed/vulcan-lowspeed-io|6|4/+72,-16| linux-gpio, linux-i2c | Low speed IO drivers|[[gpio git | http://git.kernel.org/cgit/linux/kernel/git/linusw/linux-gpio.git]] [[i2c patchwork | https://patchwork.ozlabs.org/project/linux-i2c/list]] |
+| 9| backports-4.7/acpi-kvm-arm64|10|12/+381,-168| 4.7| ACPI based KVM setup||
+|10| proposed/acpi-spcr-v8|4|11/+215,-14| linux-kernel list| Console setup in ACPI boot|[[mail | https://lkml.org/lkml/2016/5/20/305]] |
+|11| proposed/acpi-perf-arm64-v3|5|8/+360,-83| linux-kernel list| ACPI based PMU setup for ARM64|[[mail | https://lkml.org/lkml/2016/4/8/548]] |
+|12| backports-4.7/aarch32-el0-unsupported|6|6/+173,-117| 4.7| Handle processor without 32-bit support in EL0||
 
 ==vulcan-4.7-tracking/tip
 
