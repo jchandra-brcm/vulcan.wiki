@@ -1,0 +1,32 @@
+==Kernel config summary:
+
+{{{
+# needed for 2 node configuration
+CONFIG_NR_CPUS=256
+
+# NUMA if you need it
+CONFIG_NUMA=y
+
+# scheduler support for multi-threaded cores 
+CONFIG_SCHED_SMT=y
+
+# suggested but not needed
+CONFIG_ARM64_64K_PAGES=y
+
+# ACPI based MMC/SD interface
+CONFIG_MMC_SDHCI_ACPI=y
+
+# GPIO block
+CONFIG_GPIO_XLP=y
+
+# I2C block
+CONFIG_I2C_XLP9XX=y
+
+# rest of the options are in defconfig
+# ARCH_VULCAN, ACPI, GICv3, GICv3 ITS, ACPI based PCI, USB, MSI/MSI-X
+# can turn off other architectures CONFIG_ARCH_* to save space
+
+# 8.1 features
+# CONFIG_ARM64_LSE_ATOMICS can be set, CONFIG_ARM64_VHE is default
+
+}}}
