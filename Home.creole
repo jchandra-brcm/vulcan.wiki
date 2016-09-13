@@ -1,1 +1,19 @@
-todo
+== vulcan-4.8-tracking
+|=# |=Branch\\[Commits]|=From |=Desc |=Link|
+| 1|backports-4.9/vulcan-lowspeed-io\\[2 commits]| 4.9 -next branch in SPI and ACPI| ACPI based SPI|[[spi git | http://git.kernel.org/cgit/linux/kernel/git/broonie/spi.git/]] [[acpi git | http://git.kernel.org/cgit/linux/kernel/git/rafael/linux-pm.git/]] |
+| 2|proposed/acpi-gicv3-its-v10\\[8 commits]| v10 posted on linux-kernel mailing list| ACPI based GICv3 ITS|[[mail | https://lkml.org/lkml/2016/9/6/153]] |
+| 3|proposed/vulcan-dma-alias-fix-v2\\[2 commits]| linux-pci list| DMA alias search fix for Vulcan|[[mail | http://www.spinics.net/lists/linux-pci/msg51001.html]] |
+| 4|proposed/acpi-spcr-v10\\[4 commits]| v10 linux-kernel list| Console setup in ACPI boot|[[mail | https://lkml.org/lkml/2016/9/5/281]] |
+| 5|proposed/acpi-perf-arm64-v8\\[10 commits]| linux-acpi list| ACPI based PMU setup for ARM64|[[mail | http://www.spinics.net/lists/linux-acpi/msg68621.html]] |
+
+== vulcan-4.7.3-stable
+
+|=# |=Branch\\[Commits]|=From |=Desc |=Link|
+| 1|backports-4.8/acpi-pci-arm64\\[11 commits]| 4.8| ACPI based PCI for ARM64||
+| 2|backports-4.8/arm64-acpi-numa\\[15 commits]| 4.8| ACPI based NUMA for ARM64||
+| 3|backports-4.8/vulcan-lowspeed-io\\[4 commits]| 4.8| ACPI support for I2C and GPIO||
+| 4|backports-4.9/vulcan-lowspeed-io\\[2 commits]| 4.9 -next branch in SPI and ACPI| ACPI based SPI|[[spi git | http://git.kernel.org/cgit/linux/kernel/git/broonie/spi.git/]] [[acpi git | http://git.kernel.org/cgit/linux/kernel/git/rafael/linux-pm.git/]] |
+| 5|proposed/acpi-gicv3-its-v10\\[9 commits]| v10 posted on linux-kernel mailing list| ACPI based GICv3 ITS|[[mail | https://lkml.org/lkml/2016/9/6/153]] |
+| 6|proposed/vulcan-dma-alias-fix-v2\\[2 commits]| linux-pci list| DMA alias search fix for Vulcan|[[mail | http://www.spinics.net/lists/linux-pci/msg51001.html]] |
+| 7|proposed/acpi-spcr-v10\\[4 commits]| v10 linux-kernel list| Console setup in ACPI boot|[[mail | https://lkml.org/lkml/2016/9/5/281]] |
+| 8|proposed/acpi-perf-arm64-v8\\[10 commits]| linux-acpi list| ACPI based PMU setup for ARM64|[[mail | http://www.spinics.net/lists/linux-acpi/msg68621.html]] |
