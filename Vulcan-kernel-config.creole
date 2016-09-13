@@ -22,6 +22,12 @@ CONFIG_GPIO_XLP=y
 # I2C block
 CONFIG_I2C_XLP9XX=y
 
+# SPI block
+CONFIG_SPI_XLP=y
+
+# SD/MMC interface
+CONFIG_MMC_SDHCI_ACPI=y
+
 # rest of the options are in defconfig
 # ARCH_VULCAN, ACPI, GICv3, GICv3 ITS, ACPI based PCI, USB, MSI/MSI-X
 # can turn off other architectures CONFIG_ARCH_* to save space
