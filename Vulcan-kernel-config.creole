@@ -1,5 +1,7 @@
 ==Kernel config summary:
 
+===Changes from ARM64 defconfig
+
 {{{
 # needed for 2 node configuration
 CONFIG_NR_CPUS=256
@@ -25,9 +27,6 @@ CONFIG_I2C_XLP9XX=y
 # SPI block
 CONFIG_SPI_XLP=y
 
-# SD/MMC interface
-CONFIG_MMC_SDHCI_ACPI=y
-
 # rest of the options are in defconfig
 # ARCH_VULCAN, ACPI, GICv3, GICv3 ITS, ACPI based PCI, USB, MSI/MSI-X
 # can turn off other architectures CONFIG_ARCH_* to save space
@@ -35,4 +34,6 @@ CONFIG_MMC_SDHCI_ACPI=y
 # 8.1 features
 # CONFIG_ARM64_LSE_ATOMICS can be set, CONFIG_ARM64_VHE is default
 
+# other arm64 platforms (and drivers specific to them) can be disabled
+# e.g CONFIG_ARCH_MVEBU, CONFIG_ARCH_QCOM, CONFIG_ARCH_ROCKCHIP, and so on
 }}}
